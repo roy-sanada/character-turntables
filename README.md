@@ -10,8 +10,10 @@
 index.html          展厅首页（由 tools/add_character.py 按 characters.json 生成，勿手改）
 characters.json     角色清单
 vice/               薇思 Vice：index.html 转台 + preview.webp 八视角预览
-mature/             麦卓 Mature：同上
+mature/             麦卓 Mature：index.html 带模型切换（默认豆包版，可切 Muse 版），
+                    frames-doubao.js / frames-muse.js 两套帧按需加载，只下载选中的一套
 tools/add_character.py  添加/更新角色并重建首页
+tools/build_model_switcher.py  把同一角色的多模型转台合成带切换按钮的页面
 ```
 
 每个角色一个文件夹，网址形如 `https://<用户名>.github.io/character-turntables/vice/`。
