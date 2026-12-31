@@ -73,7 +73,7 @@ GALLERY = """<!DOCTYPE html>
 <main class="grid">
 __CARDS__
 </main>
-<footer>Character Turntables · 共 __COUNT__ 位角色</footer>
+<footer>Character Turntables · 共 __COUNT__ 位角色 · <a href="https://ko-fi.com/roysanada" style="color:inherit">☕ 支持这个项目</a></footer>
 </body>
 </html>
 """
