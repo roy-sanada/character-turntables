@@ -10,5 +10,11 @@
     "name_zh": "麦卓",
     "name_en": "Mature",
     "preview": "preview.webp"
+  },
+  {
+    "slug": "char010",
+    "name_zh": "艾莉亚・星语",
+    "name_en": "char_010",
+    "preview": "preview.webp"
   }
 ]
