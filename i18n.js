@@ -43,7 +43,7 @@
   var CHARS = {
     vice:      { zh: '薇思',        en: 'Vice',        subZh: 'Vice',            subEn: '薇思' },
     mature:    { zh: '麦卓',        en: 'Mature',      subZh: 'Mature',          subEn: '麦卓' },
-    char010:   { zh: '艾莉亚・星语', en: 'Aria Xingyu', subZh: 'char_010',        subEn: 'char_010 · 艾莉亚・星语' },
+    char010:   { zh: '艾莉亚・星语', en: 'Aria Starwhisper', subZh: 'char_010',        subEn: 'char_010 · 艾莉亚・星语' },
     char003:   { zh: '顾言辞',      en: 'Gu Yanci',    subZh: 'char_003 · P015', subEn: 'char_003 · P015 · 顾言辞' },
     moqinghan: { zh: '莫清寒',      en: 'Mo Qinghan',  subZh: 'Mo Qinghan',      subEn: '莫清寒' }
   };
